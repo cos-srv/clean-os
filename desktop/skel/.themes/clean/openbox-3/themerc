@@ -1,0 +1,63 @@
+# Clean OS – flaches, dunkles Openbox-Theme
+border.width: 1
+padding.width: 12
+padding.height: 10
+window.handle.width: 0
+window.client.padding.width: 0
+window.client.padding.height: 0
+
+window.active.border.color: #2a2d33
+window.inactive.border.color: #1a1c20
+window.active.client.color: #0b0c0e
+window.inactive.client.color: #0b0c0e
+
+window.active.title.bg: flat solid
+window.active.title.bg.color: #121418
+window.inactive.title.bg: flat solid
+window.inactive.title.bg.color: #0e0f12
+window.active.label.bg: parentrelative
+window.inactive.label.bg: parentrelative
+window.active.label.text.color: #e8eaed
+window.inactive.label.text.color: #5c626b
+window.label.text.justify: left
+
+window.active.button.unpressed.bg: parentrelative
+window.active.button.unpressed.image.color: #8a9099
+window.active.button.hover.bg: flat solid
+window.active.button.hover.bg.color: #22252b
+window.active.button.hover.image.color: #e8eaed
+window.active.button.pressed.bg: flat solid
+window.active.button.pressed.bg.color: #d4ff3a
+window.active.button.pressed.image.color: #0b0c0e
+window.inactive.button.unpressed.bg: parentrelative
+window.inactive.button.unpressed.image.color: #3a3e45
+window.inactive.button.hover.bg: parentrelative
+window.inactive.button.hover.image.color: #8a9099
+window.active.button.disabled.image.color: #3a3e45
+window.inactive.button.disabled.image.color: #2a2d33
+
+menu.border.width: 1
+menu.border.color: #2a2d33
+menu.separator.color: #22252b
+menu.separator.padding.height: 4
+menu.items.bg: flat solid
+menu.items.bg.color: #121418
+menu.items.text.color: #c9ccd1
+menu.items.disabled.text.color: #5c626b
+menu.items.active.bg: flat solid
+menu.items.active.bg.color: #d4ff3a
+menu.items.active.text.color: #0b0c0e
+menu.title.bg: flat solid
+menu.title.bg.color: #0b0c0e
+menu.title.text.color: #5c626b
+menu.title.text.justify: left
+
+osd.bg: flat solid
+osd.bg.color: #121418
+osd.border.width: 1
+osd.border.color: #2a2d33
+osd.label.text.color: #e8eaed
+osd.hilight.bg: flat solid
+osd.hilight.bg.color: #d4ff3a
+osd.unhilight.bg: flat solid
+osd.unhilight.bg.color: #22252b

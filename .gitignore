@@ -1,0 +1,12 @@
+# Secrets
+.env
+
+# System
+.DS_Store
+
+# Lokale Tool-/Editor-Dateien
+.claude/
+CLAUDE.md
+.vscode/
+.idea/
+node_modules/

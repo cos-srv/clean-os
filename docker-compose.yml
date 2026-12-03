@@ -1,0 +1,25 @@
+services:
+  gate:
+    build: ./gate
+    image: clean-os-gate
+    restart: unless-stopped
+    # Nur lokal erreichbar. Für einen Server: hinter HTTPS-Reverse-Proxy stellen
+    # (z. B. Caddy) und TRUST_PROXY=1 setzen.
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      ACCESS_CODE: ${ACCESS_CODE:?ACCESS_CODE fehlt – erst ./start.sh ausführen}
+      DESKTOP_IMAGE: clean-os-desktop
+      DOCKER_NETWORK: cleanos-net
+      MAX_SESSIONS: ${MAX_SESSIONS:-1}
+      SESSION_MAX_MINUTES: ${SESSION_MAX_MINUTES:-240}
+      TRUST_PROXY: ${TRUST_PROXY:-0}
+    volumes:
+      # Gate startet/löscht die Desktop-Container
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      - cleanos
+
+networks:
+  cleanos:
+    name: cleanos-net

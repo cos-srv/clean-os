@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>clean-os</title>
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main id="login">
+      <form id="form" autocomplete="off" novalidate>
+        <label for="code" class="sr">Zugangscode</label>
+        <div class="field">
+          <input
+            id="code"
+            name="cleanos-code"
+            inputmode="numeric"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            maxlength="19"
+            placeholder="0000 0000 0000 0000"
+            class="masked"
+            aria-describedby="status"
+          />
+          <button type="button" id="toggle" aria-label="Code anzeigen" title="Code anzeigen">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+          <button type="submit" id="submit" aria-label="Sitzung starten" title="Sitzung starten">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+        <p id="status" role="status" aria-live="polite"><i></i><span>bereit · nur ram</span></p>
+      </form>
+    </main>
+
+    <div id="screen" hidden></div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

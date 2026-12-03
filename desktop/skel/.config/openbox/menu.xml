@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openbox_menu xmlns="http://openbox.org/3.4/menu">
+  <menu id="root-menu" label="clean-os">
+    <item label="Terminal">
+      <action name="Execute"><command>lxterminal</command></action>
+    </item>
+    <item label="Dateien">
+      <action name="Execute"><command>pcmanfm</command></action>
+    </item>
+    <item label="Tor Browser">
+      <action name="Execute"><command>tor-browser</command></action>
+    </item>
+  </menu>
+</openbox_menu>

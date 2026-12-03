@@ -1,0 +1,172 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b0c0e;
+  --field: #111215;
+  --line: #22252b;
+  --text: #e8eaed;
+  --muted: #5c626b;
+  --accent: #d4ff3a;
+  --err: #ff6b6b;
+  --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font: 13px/1.5 var(--mono);
+  -webkit-font-smoothing: antialiased;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+#login {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+form {
+  width: 100%;
+  max-width: 400px;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--field);
+  transition: border-color 0.15s;
+}
+
+.field:focus-within {
+  border-color: #3a3e45;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 10px 10px 12px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: 500 18px/1 var(--mono);
+  letter-spacing: 0.08em;
+  outline: none;
+}
+
+input::placeholder {
+  color: #2e3238;
+}
+
+input.masked {
+  -webkit-text-security: disc;
+}
+
+.field button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.field svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#toggle:hover {
+  color: var(--text);
+}
+
+#submit {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+#submit:hover {
+  background: #e2ff7a;
+}
+
+#submit:disabled {
+  background: var(--line);
+  color: var(--muted);
+  cursor: progress;
+}
+
+#status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+#status i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+#status.busy i {
+  animation: pulse 0.9s ease-in-out infinite;
+}
+
+#status.err {
+  color: var(--err);
+}
+
+#status.err i {
+  background: var(--err);
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+#screen {
+  position: fixed;
+  inset: 0;
+  background: var(--bg);
+}
+
+#screen.pending {
+  visibility: hidden;
+}
